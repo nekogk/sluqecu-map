@@ -4,12 +4,10 @@ const mapName = 'sluqecu_map';
 const params = new URLSearchParams(location.search);
 const isEmbed = params.has('embed');
 
-// 테마: 버튼 안 눌림 = 라이트, 눌림 = 다크. 00~03 = 라이트, 04~07 = 다크
-// ?theme=light / ?theme=dark 로 고정 가능 (embed하는 사이트에서 지정). 없으면 시스템 테마를 따름
 const systemDark = window.matchMedia('(prefers-color-scheme: dark)');
 const themeParam = params.get('theme');
 const fixedTheme = (themeParam === 'light' || themeParam === 'dark') ? themeParam : null;
-let followSystem = !fixedTheme; // 사용자가 버튼을 누르거나 테마가 지정되면 시스템을 더 이상 따르지 않음
+let followSystem = !fixedTheme;
 let darkMode = fixedTheme ? fixedTheme === 'dark' : systemDark.matches;
 const themeOffset = () => darkMode ? 4 : 0;
 
@@ -30,7 +28,6 @@ function initialView() {
     };
 }
 
-// 크기 단위(1u = 1vh). embed에서는 iframe이 작아도 글자가 읽히도록 최소 720px 화면 기준
 function unitPx() {
     return parseFloat(getComputedStyle(document.documentElement).fontSize);
 }
@@ -145,15 +142,12 @@ function toggleTheme(btnElement) {
     updateMapLayers();
 }
 
-// 테마가 지정되지 않았고 버튼도 안 눌렀으면, 시스템 테마가 바뀔 때 같이 바뀜
 systemDark.addEventListener('change', e => {
     if (!followSystem) return;
     applyTheme(e.matches);
     updateMapLayers();
 });
 
-// embed: 부모 사이트에서 새로고침 없이 테마 변경
-// iframe.contentWindow.postMessage({ theme: 'dark' }, '*')  // 'light' | 'dark' | 'auto'
 window.addEventListener('message', e => {
     if (!isEmbed || e.source !== window.parent) return;
     const theme = e.data && e.data.theme;
@@ -180,7 +174,6 @@ Promise.all([
     map.setView(view.center, view.zoom);
 });
 
-// 현재 위치 → 주소 (?at=위도,경도&z=줌)
 function viewUrl(center, zoom) {
     const lat = Array.isArray(center) ? center[0] : center.lat;
     const lng = Array.isArray(center) ? center[1] : center.lng;
