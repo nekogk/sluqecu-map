@@ -28,6 +28,7 @@
 @font-face {
     font-family: 'Rm';
     src: url('fonts/RusimezSans.otf') format('opentype');
+    unicode-range: U+E000-EFFF;
 }
 
 body { margin: 0; padding: 0; }
