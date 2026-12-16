@@ -131,7 +131,7 @@
  {"id": "sluqecu_shishices_hatarechetu04_01_37", "rank": "a", "icon": "castle", "coords": [20652, 35901], "names": {"ro": "玄臨宮", "en": "Gyru Palace"}},
 
  {"id": "sluqecu_shishices_qecxyani", "rank": "t", "coords": [20003, 35533], "names": {"ro": "尺幸街", "en": "Qecxyani Street"}},
- {"id": "sluqecu_shishices_qecxyani_01_12", "rank": "c", "icon": "hospital", "coords": [20380, 35571], "names": {"ro": "恩池病院", "en": "Shixidaba Hospital"}},
+ {"id": "sluqecu_shishices_qecxyani_01_12", "rank": "c", "icon": "hospital", "coords": [20380, 35571], "names": {"ro": "恩池病院", "en": "Shixise Hospital"}},
  {"id": "sluqecu_shishices_qecxyani_01_21", "rank": "b", "icon": "account", "coords": [20220, 35439], "names": {"ro": "鉄道庁", "en": "Railway Agency"}},
  {"id": "sluqecu_shishices_qecxyani_03_01", "rank": "a", "icon": "train", "coords": [19853, 35844], "names": {"ro": "緑山駅", "en": "Sluqecu Station"}},
  {"id": "sluqecu_shishices_qecxyani_03_02", "rank": "c", "icon": "bus", "coords": [19902, 35765], "names": {"ro": "合乗車換乗場", "en": "Bus Transfer Center"}},
