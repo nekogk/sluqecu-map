@@ -336,15 +336,18 @@
  {"id": "sluqecu_pijizu_cherema", "rank": "t", "coords": [19850, 34316], "names": {"ro": "氏罗万街", "en": "Cherema Street"}},
  {"id": "sluqecu_pijizu_cherema_01_01", "rank": "a", "icon": "park", "coords": [19726, 34700], "names": {"ro": "公園", "en": "Rinodeya Park"}},
 
- {"id": "sluqecu_pijizu_rujewho01", "rank": "s", "coords": [19015, 34654], "names": {"ro": "納熱一番街", "en": "Rujewho 1st Street"}},
+ {"id": "sluqecu_pijizu_cesezema", "rank": "t", "coords": [19015, 34654], "names": {"ro": "逰読街", "en": "Cesezema Street"}},
 
- {"id": "sluqecu_pijizu_rujewho02", "rank": "s", "coords": [18517, 34083], "names": {"ro": "納熱二番街", "en": "Rujewho 2nd Street"}},
+ {"id": "sluqecu_pijizu_rujewho01", "rank": "s", "coords": [18517, 34083], "names": {"ro": "納熱一番街", "en": "Rujewho 1st Street"}},
+ {"id": "sluqecu_pijizu_rujewho01_02_21", "rank": "b", "icon": "mall", "coords": [18690, 33989], "names": {"ro": "納熱駅店場", "en": "Rujewho Station Mall"}},
 
- {"id": "sluqecu_pijizu_rujewho03", "rank": "s", "coords": [19018, 33389], "names": {"ro": "納熱三番街", "en": "Rujewho 3st Street"}},
+ {"id": "sluqecu_pijizu_rujewho02", "rank": "s", "coords": [19018, 33389], "names": {"ro": "納熱二番街", "en": "Rujewho 2nd Street"}},
 
- {"id": "sluqecu_pijizu_rujewho04", "rank": "s", "coords": [19103, 32282], "names": {"ro": "納熱四番街", "en": "Rujewho 4th Street"}},
+ {"id": "sluqecu_pijizu_rujewho03", "rank": "s", "coords": [19103, 32282], "names": {"ro": "納熱三番街", "en": "Rujewho 3st Street"}},
 
  {"id": "sluqecu_pijizu_whano", "rank": "t", "coords": [17582, 34524], "names": {"ro": "花南街", "en": "Whano Street"}},
+ {"id": "sluqecu_pijizu_whano_01_02", "rank": "c", "icon": "square", "coords": [18210, 34623], "names": {"ro": "説短駅広場", "en": "Ejibica Station Square"}},
+ {"id": "sluqecu_pijizu_whano_04_11", "rank": "b", "icon": "park", "coords": [17747, 34606], "names": {"ro": "花南公園", "en": "Whano Park"}},
  {"id": "sluqecu_pijizu_whano_04_14", "rank": "b", "icon": "factory", "coords": [17467, 34868], "names": {"ro": "説短車輌基地", "en": "Ejibica Depot"}},
 
  {"id": "sluqecu_resexwa_rewereshu", "rank": "t", "coords": [16310, 37201], "names": {"ro": "偉袖街", "en": "Rewereshu Street"}},
