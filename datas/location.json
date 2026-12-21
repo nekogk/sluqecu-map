@@ -270,10 +270,12 @@
 
  {"id": "sluqecu_resjize_tubeninya", "rank": "t", "coords": [26600, 34560], "names": {"ro": "丘雁街", "en": "Tubeninya Street"}},
  {"id": "sluqecu_resjize_tubeninya_01_01", "rank": "a", "icon": "park", "coords": [26896, 34752], "names": {"ro": "競技場公園", "en": "Stadium Park"}},
- {"id": "sluqecu_resjize_tubeninya_01_04", "rank": "c", "icon": "parking", "coords": [27104, 34408], "names": {"ro": "競技場駐車棟", "en": "Stadium Parking Tower"}},
+ {"id": "sluqecu_resjize_tubeninya_01_04", "rank": "b", "icon": "attractions", "coords": [27161, 34551], "names": {"ro": "司㦮体育館", "en": "Resjize Gymnasium"}},
+ {"id": "sluqecu_resjize_tubeninya_01_09", "rank": "b", "icon": "star", "coords": [27106, 34831], "names": {"ro": "司㦮野球場", "en": "Resjize Baseball Stadium"}},
+ {"id": "sluqecu_resjize_tubeninya_01_11", "rank": "c", "icon": "parking", "coords": [27104, 34408], "names": {"ro": "競技場駐車棟", "en": "Stadium Parking Tower"}},
  {"id": "sluqecu_resjize_tubeninya_01_12", "rank": "b", "icon": "star", "coords": [26928, 34648], "names": {"ro": "大競技場", "en": " Grand Stadium"}},
  {"id": "sluqecu_resjize_tubeninya_01_13", "rank": "c", "icon": "theater", "coords": [26800, 34880], "names": {"ro": "室内競技館", "en": "Indoor Arena"}},
- {"id": "sluqecu_resjize_tubeninya_01_16", "rank": "c", "icon": "attractions", "coords": [27102, 34642], "names": {"ro": "競技場水泳館", "en": "Stadium Aquatics Center"}},
+ {"id": "sluqecu_resjize_tubeninya_01_16", "rank": "c", "icon": "attractions", "coords": [27102, 34642], "names": {"ro": "司㦮水泳館", "en": "Resjize Aquatics Center"}},
 
  {"id": "sluqecu_shitobu_mixyagher", "rank": "t", "coords": [26960, 35600], "names": {"ro": "来黒街", "en": "Mixyagher Street"}},
 
