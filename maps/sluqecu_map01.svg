@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:x="adobe:ns:meta/" xmlns:xmpMM="http://ns.adobe.com/xap/1.0/mm/" width="4096" height="4096" viewBox="0 0 4096 4096"><metadata><x:xmpmeta x:xmptk="XMP Core 6.0.0"><rdf:RDF><rdf:Description rdf:about="" xmpMM:DocumentID="xmp.did:cb9f5498-bb58-4572-8043-8c369e6bfb9b" xmpMM:InstanceID="xmp.iid:cb9f5498-bb58-4572-8043-8c369e6bfb9b" dcterms:provenance="https://cai-manifests.adobe.com/manifests/urn-c2pa-7e48aa57-7c37-4eb6-8a8d-86e39b4eaeba-adobe"> </rdf:Description></rdf:RDF></x:xmpmeta>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:x="adobe:ns:meta/" xmlns:xmpMM="http://ns.adobe.com/xap/1.0/mm/" width="4096" height="4096" viewBox="0 0 4096 4096"><metadata><x:xmpmeta x:xmptk="XMP Core 6.0.0"><rdf:RDF><rdf:Description rdf:about="" xmpMM:DocumentID="xmp.did:cb9f5498-bb58-4572-8043-8c369e6bfb9b" xmpMM:InstanceID="xmp.iid:cb9f5498-bb58-4572-8043-8c369e6bfb9b" dcterms:provenance="https://cai-manifests.adobe.com/manifests/urn-c2pa-07609844-6fed-4a21-8815-b62e26bfa158-adobe"> </rdf:Description></rdf:RDF></x:xmpmeta>
 </metadata>
   <defs>
     <style>
@@ -4315,7 +4315,6 @@
       <polygon class="cls-58" points="2160.9861 2204.1633 2159.9573 2207.9641 2170.2717 2210.9743 2171.2781 2206.9475 2160.9861 2204.1633" />
       <path class="cls-58" d="M2140.741,2198.8401c-.5278,0-.9941.334-1.1606.8311l-.7144,2.1377,6.7588,1.9727,1.1152-3.1284-5.6426-1.7583c-.1157-.0361-.2358-.0547-.3564-.0547Z" />
       <path class="cls-58" d="M2150.6726,2197.0529l-.9404,2.9565c-.1245.3896-.3926.7065-.7563.8931-.2144.1099-.4541.1685-.6929.1685-.1597,0-.3188-.0254-.4727-.0752l-.3267-.1064-1.1089,3.1108,6.6885,1.9521,2.2104-7.5449-4.6011-1.3545Z" />
-      <path class="cls-58" d="M2147.7449,2200.1574l.3032.0952c.0791.0254.1567.0381.2349.0381.1172,0,.2305-.0278.3369-.0825.1772-.0908.3086-.2456.3691-.4355l.936-2.9395-.9004-.2651-1.2798,3.5894Z" />
       <path class="cls-58" d="M2137.113,2190.5432c-1.3198,0-2.6152.2241-3.856.6655l.8892,1.3462c.6523.9868.834,2.2041.498,3.3398l-.6138,2.0742,4.8057,1.4683.0049-.0142c.2729-.8149,1.0366-1.3628,1.9014-1.3628.1992,0,.3965.0298.5874.0894l5.6699,1.7744,2.2598-6.3379-8.9224-2.5845c-1.0522-.3037-2.1367-.4585-3.2241-.4585Z" />
       <polygon class="cls-58" points="2149.2874 2195.8332 2155.4929 2197.6594 2156.1057 2195.5686 2150.0105 2193.8034 2149.2874 2195.8332" />
       <polygon class="cls-58" points="2161.1897 2203.4094 2171.467 2206.1901 2172.9045 2200.4333 2162.7878 2197.5041 2161.1897 2203.4094" />
