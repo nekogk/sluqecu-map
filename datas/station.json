@@ -84,7 +84,7 @@
   {"id": "sluqecu_metro_128", "rank": "c", "icon": "subway", "coords": [31219, 27040], "names": {"ro": "春宮駅", "en": "Ritermelyu Station"}},
   {"id": "sluqecu_metro_129", "rank": "c", "icon": "subway", "coords": [31139, 27872], "names": {"ro": "延地駅", "en": "Yezrechetu Station"}},
   {"id": "sluqecu_metro_130", "rank": "b", "icon": "subway", "coords": [30933, 28663], "names": {"ro": "延南六番街駅", "en": "Lano 6th Street Station"}},
-  {"id": "sluqecu_metro_131", "rank": "b", "icon": "subway", "coords": [30705, 29432], "names": {"ro": "処腹駅", "en": "Wacachefu Station"}},
+  {"id": "sluqecu_metro_131", "rank": "b", "icon": "subway", "coords": [30705, 29432], "names": {"ro": "処腹駅", "en": "Zbyefu Station"}},
   {"id": "sluqecu_metro_132", "rank": "b", "icon": "subway", "coords": [30524, 30116], "names": {"ro": "延南四番街駅", "en": "Lano 4th Street Station"}},
   {"id": "sluqecu_metro_133", "rank": "c", "icon": "subway", "coords": [30314, 30890], "names": {"ro": "延南三番街駅", "en": "Lano 3rd Street Station"}},
   {"id": "sluqecu_metro_134", "rank": "b", "icon": "subway", "coords": [30081, 31728], "names": {"ro": "起和内駅", "en": "Shighene Station"}},
