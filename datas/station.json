@@ -61,6 +61,7 @@
   {"id": "hayane_railroad_21502", "rank": "b", "icon": "subway", "coords": [17075, 35325], "names": {"ro": "八蓮駅", "en": "Sobecalye Station"}},
 
   {"id": "hayane_railroad_22493", "rank": "b", "icon": "subway", "coords": [23395, 29431], "names": {"ro": "同川駅", "en": "Regocheqa Station"}},
+  {"id": "hayane_railroad_22494", "rank": "c", "icon": "subway", "coords": [23192, 30540], "names": {"ro": "可城駅", "en": "Dofyecer Station"}},
   {"id": "hayane_railroad_22496", "rank": "b", "icon": "subway", "coords": [23092, 32457], "names": {"ro": "虚氜区庁駅", "en": "Zbaedo Ward Office Station"}},
   {"id": "hayane_railroad_22497", "rank": "b", "icon": "subway", "coords": [22662, 33877], "names": {"ro": "朗权駅", "en": "Yelyamyu Station"}},
   {"id": "hayane_railroad_22498", "rank": "b", "icon": "subway", "coords": [22295, 34890], "names": {"ro": "行読駅", "en": "Harema Station"}},
@@ -419,6 +420,10 @@
   {"id": "sluqecu_metro_1448", "rank": "c", "icon": "subway", "coords": [34491, 38099], "names": {"ro": "長春駅", "en": "Saririter Station"}},
   {"id": "sluqecu_metro_1451", "rank": "c", "icon": "subway", "coords": [32672, 37284], "names": {"ro": "溝出駅", "en": "Seghisa Station"}},
   {"id": "sluqecu_metro_1452", "rank": "c", "icon": "subway", "coords": [32175, 36990], "names": {"ro": "紫衣駅", "en": "Michizufu Station"}},
+  {"id": "sluqecu_metro_1542", "rank": "c", "icon": "subway", "coords": [40190, 36501], "names": {"ro": "新英寧駅", "en": "Zji-Xane Station"}},
+  {"id": "sluqecu_metro_1543", "rank": "c", "icon": "subway", "coords": [38855, 37756], "names": {"ro": "英寧駅", "en": "Xane Station"}},
+  {"id": "sluqecu_metro_1544", "rank": "b", "icon": "subway", "coords": [37850, 39010], "names": {"ro": "結栄駅", "en": "Shizemu Station"}},
+  {"id": "sluqecu_metro_1545", "rank": "b", "icon": "subway", "coords": [38342, 39818], "names": {"ro": "郷老駅", "en": "Shazari Station"}},
   {"id": "sluqecu_metro_1547", "rank": "c", "icon": "subway", "coords": [36784, 41403], "names": {"ro": "見世知駅", "en": "Kesete Station"}},
   {"id": "sluqecu_metro_1548", "rank": "c", "icon": "subway", "coords": [36120, 42040], "names": {"ro": "閑宗駅", "en": "Meyemes Station"}},
 
@@ -429,8 +434,14 @@
   {"id": "sluqecu_metro_1553", "rank": "c", "icon": "subway", "coords": [31942, 44560], "names": {"ro": "黒刺台駅", "en": "Shijiseji Station"}},
   {"id": "sluqecu_metro_1558", "rank": "c", "icon": "subway", "coords": [27915, 43890], "names": {"ro": "生津東駅", "en": "Katuju-Xigosha Station"}},
   {"id": "sluqecu_metro_1560", "rank": "c", "icon": "subway", "coords": [26829, 45469], "names": {"ro": "潮見区庁駅", "en": "Sezomuri Ward Office Station"}},
+  {"id": "sluqecu_metro_1565", "rank": "c", "icon": "subway", "coords": [26362, 50113], "names": {"ro": "小利駅", "en": "Shamoho Station"}},
+  {"id": "sluqecu_metro_1566", "rank": "c", "icon": "subway", "coords": [26437, 51002], "names": {"ro": "新島駅", "en": "Zjisanya Station"}},
+  {"id": "sluqecu_metro_1567", "rank": "c", "icon": "subway", "coords": [25660, 51613], "names": {"ro": "港島駅", "en": "Seshasanya Station"}},
 
   {"id": "sluqecu_lrt_hr33", "rank": "c", "icon": "subway", "coords": [27282, 30061], "names": {"ro": "緑大後門駅", "en": "NSU West Gate Station"}},
+  {"id": "sluqecu_lrt_hr36", "rank": "b", "icon": "subway", "coords": [25457, 30550], "names": {"ro": "胡崎駅", "en": "Gahe Station"}},
+  {"id": "sluqecu_lrt_hr38", "rank": "c", "icon": "subway", "coords": [24040, 30678], "names": {"ro": "名内駅", "en": "Koshipejoda Station"}},
+  {"id": "sluqecu_lrt_hr39", "rank": "c", "icon": "subway", "coords": [23999, 31276], "names": {"ro": "下明駅", "en": "Shayejer Station"}},
   {"id": "sluqecu_lrt_hr42", "rank": "c", "icon": "subway", "coords": [23502, 33295], "names": {"ro": "汽入駅", "en": "Sechiru Station"}},
   {"id": "sluqecu_lrt_hr44", "rank": "c", "icon": "subway", "coords": [23228, 34508], "names": {"ro": "非綿駅", "en": "Gharishibo Station"}},
   {"id": "sluqecu_lrt_hr47", "rank": "c", "icon": "subway", "coords": [22756, 36333], "names": {"ro": "頋恋手駅", "en": "Qarocec Station"}},
@@ -452,5 +463,7 @@
 
   {"id": "sluqecu_lrt_ln48", "rank": "c", "icon": "subway", "coords": [32010, 31066], "names": {"ro": "宿円駅", "en": "Mesujesa Station"}},
   {"id": "sluqecu_lrt_ln49", "rank": "c", "icon": "subway", "coords": [31465, 31375], "names": {"ro": "卑捲駅", "en": "Tepesjefa Station"}},
-  {"id": "sluqecu_lrt_ln63", "rank": "c", "icon": "subway", "coords": [26307, 36887], "names": {"ro": "海斗棒駅", "en": "Shitobu Station"}}
+  {"id": "sluqecu_lrt_ln63", "rank": "c", "icon": "subway", "coords": [26307, 36887], "names": {"ro": "海斗棒駅", "en": "Shitobu Station"}},
+  {"id": "sluqecu_lrt_rs53", "rank": "c", "icon": "subway", "coords": [27205, 48486], "names": {"ro": "新青居駅", "en": "Zji-Yejis Station"}},
+  {"id": "sluqecu_lrt_rs54", "rank": "b", "icon": "subway", "coords": [26499, 48511], "names": {"ro": "田浦駅", "en": "Weshisefu Station"}}
 ]
