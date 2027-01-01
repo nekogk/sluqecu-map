@@ -77,7 +77,7 @@
   {"id": "hayane_railroad_22503", "rank": "b", "icon": "subway", "coords": [20690, 38748], "names": {"ro": "刺端駅", "en": "Dajarisa Station"}},
   {"id": "hayane_railroad_22504", "rank": "b", "icon": "subway", "coords": [20356, 39889], "names": {"ro": "新照駅", "en": "Zjiwheza Station"}},
   {"id": "hayane_railroad_22505", "rank": "b", "icon": "subway", "coords": [20025, 41730], "names": {"ro": "電田駅", "en": "Yujuhateba Station"}},
-  {"id": "hayane_railroad_22506", "rank": "c", "icon": "subway", "coords": [19960, 43598], "names": {"ro": "新電田駅", "en": "Zji-Yujuhateba Station"}},
+  {"id": "hayane_railroad_22506", "rank": "c", "icon": "subway", "coords": [19960, 43598], "names": {"ro": "信現北駅", "en": "Reqeyuze-Rube Station"}},
   {"id": "hayane_railroad_22507", "rank": "c", "icon": "subway", "coords": [19464, 45769], "names": {"ro": "肉軒駅", "en": "Melicga Station"}},
   {"id": "hayane_railroad_22508", "rank": "b", "icon": "subway", "coords": [18606, 47256], "names": {"ro": "駅", "en": "Yujaseme Station"}},
   {"id": "hayane_railroad_22509", "rank": "c", "icon": "subway", "coords": [17628, 48377], "names": {"ro": "深平駅", "en": "Seshebegher Station"}},
