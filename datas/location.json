@@ -68,7 +68,7 @@
  {"id": "sluqecu_zbaedo_hatarechetu05_03_21", "rank": "c", "icon": "mall", "coords": [20881, 35365], "names": {"ro": "尺幸店場", "en": "Qecxyani Soyu Mall"}},
 
  {"id": "sluqecu_zbaedo_hatarechetu06", "rank": "s", "coords": [21275, 34470], "names": {"ro": "初地六番街", "en": "Hatarechetu 6tn Street"}},
- {"id": "sluqecu_zbaedo_hatarechetu06_01_14", "rank": "a", "icon": "account", "coords": [21582, 34492], "names": {"ro": "大西州法院", "en": "Dechi State Court"}},
+ {"id": "sluqecu_zbaedo_hatarechetu06_01_14", "rank": "a", "icon": "account", "coords": [21582, 34492], "names": {"ro": "荒与児州法院", "en": "Hayane State Court"}},
  {"id": "sluqecu_zbaedo_hatarechetu06_04_03", "rank": "a", "icon": "account", "coords": [21542, 34725], "names": {"ro": "中法院", "en": "Central Court"}},
  {"id": "sluqecu_zbaedo_hatarechetu06_05_01", "rank": "a", "icon": "park", "coords": [21005, 34369], "names": {"ro": "自由公園", "en": "Park of Freedom"}},
  {"id": "sluqecu_zbaedo_hatarechetu06_05_07", "rank": "b", "icon": "square", "coords": [21237, 34491], "names": {"ro": "自由広場", "en": "Square of Freedom"}},
@@ -114,7 +114,7 @@
  {"id": "sluqecu_shishices_yuwhez03_03_20", "rank": "c", "icon": "mall", "coords": [22008, 36382], "names": {"ro": "灰降店", "en": "Yuwhez Asloes Mall"}},
 
  {"id": "sluqecu_shishices_hatarechetu02", "rank": "s", "coords": [20952, 37336], "names": {"ro": "初地二番街", "en": "Hatarechetu 2nd Street"}},
- {"id": "sluqecu_shishices_hatarechetu02_04_05", "rank": "a", "icon": "account", "coords": [21148, 37440], "names": {"ro": "大西州庁", "en": "Dechi State Capitol"}},
+ {"id": "sluqecu_shishices_hatarechetu02_04_05", "rank": "a", "icon": "account", "coords": [21148, 37440], "names": {"ro": "荒与児州庁", "en": "Hayane State Capitol"}},
 
  {"id": "sluqecu_shishices_hatarechetu03", "rank": "s", "coords": [20760, 36804], "names": {"ro": "初地三番街", "en": "Hatarechetu 3rd Street"}},
  {"id": "sluqecu_shishices_hatarechetu03_01_13", "rank": "b", "icon": "account", "coords": [21524, 36832], "names": {"ro": "緑山京庁", "en": "Sluqecu Metropolitan City Hall"}},
